@@ -1,0 +1,3 @@
+variable "pipss" {
+  type = any
+}

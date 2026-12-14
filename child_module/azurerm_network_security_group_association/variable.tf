@@ -1,0 +1,4 @@
+variable "nsgassoss" {
+  type = any
+}
+

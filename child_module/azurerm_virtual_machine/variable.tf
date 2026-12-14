@@ -1,0 +1,4 @@
+variable "vmss" {
+  type = any
+}
+

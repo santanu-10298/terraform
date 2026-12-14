@@ -1,0 +1,3 @@
+variable "stgss" {
+  type = any
+}

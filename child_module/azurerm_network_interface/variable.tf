@@ -1,0 +1,3 @@
+variable "nicss"{
+    type = any
+}

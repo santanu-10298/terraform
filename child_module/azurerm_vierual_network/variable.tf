@@ -1,0 +1,3 @@
+variable "vnetss" {
+  type = any
+}
