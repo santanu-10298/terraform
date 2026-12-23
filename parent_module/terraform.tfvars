@@ -3,14 +3,6 @@ rgss = {
         name = "shanrg"
         location = "eastus"
     } 
-    rg2 = {
-        name = "shanrg2"
-        location = "eastus"
-    } 
-    rg3 = {
-        name = "shanrg3"
-        location = "central india"
-    }
 }
 
 stgss = {
@@ -112,7 +104,7 @@ vmss = {
         vm_name = "shanvm1"
         rg_name = "shanrg"
         location = "eastus"
-        size = "Standard_B1s"
+        size = "Standard_D2s_v4"
         admin_username = "azureuser"
         admin_password = "ChangeMe@12345"
         nic_name = "shannic1"
