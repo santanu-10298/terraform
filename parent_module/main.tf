@@ -28,6 +28,7 @@ module "nsg1" {
 }
 
 module "pips987" {
+    depends_on = [module.rg1]
     source = "../child_module/azurerm_public_IP"
     pipss = var.pipss
 }
